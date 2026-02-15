@@ -1,0 +1,12 @@
+/* Passenger Dashboard Styles */
+.passenger-dashboard {
+    padding: 20px;
+}
+
+.dashboard-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}

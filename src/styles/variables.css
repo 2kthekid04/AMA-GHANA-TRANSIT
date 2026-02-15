@@ -1,0 +1,132 @@
+/* =============================================
+   CSS VARIABLES - GHANA THEME
+   ============================================= */
+
+:root {
+    /* ===== GHANA FLAG COLORS ===== */
+    --ghana-red: #CE1126;
+    --ghana-red-light: #E8394D;
+    --ghana-red-dark: #A00E1F;
+    --ghana-red-rgb: 206, 17, 38;
+    
+    --ghana-gold: #FCD116;
+    --ghana-gold-light: #FFDF4A;
+    --ghana-gold-dark: #D4A900;
+    --ghana-gold-rgb: 252, 209, 22;
+    
+    --ghana-green: #006B3F;
+    --ghana-green-light: #00925A;
+    --ghana-green-dark: #004D2C;
+    --ghana-green-rgb: 0, 107, 63;
+    
+    --ghana-black: #000000;
+    --ghana-black-rgb: 0, 0, 0;
+    
+    /* ===== NEUTRAL COLORS ===== */
+    --white: #FFFFFF;
+    --off-white: #F8F9FA;
+    --light-gray: #E9ECEF;
+    --medium-gray: #ADB5BD;
+    --gray: #6C757D;
+    --dark-gray: #495057;
+    --charcoal: #343A40;
+    --dark: #212529;
+    --black: #000000;
+    
+    /* ===== SEMANTIC COLORS ===== */
+    --success: #28A745;
+    --success-light: #D4EDDA;
+    --warning: #FFC107;
+    --warning-light: #FFF3CD;
+    --danger: #DC3545;
+    --danger-light: #F8D7DA;
+    --info: #17A2B8;
+    --info-light: #D1ECF1;
+    
+    /* ===== GRADIENTS ===== */
+    --gradient-green: linear-gradient(135deg, var(--ghana-green) 0%, var(--ghana-green-dark) 100%);
+    --gradient-gold: linear-gradient(135deg, var(--ghana-gold) 0%, var(--ghana-gold-dark) 100%);
+    --gradient-red: linear-gradient(135deg, var(--ghana-red) 0%, var(--ghana-red-dark) 100%);
+    --gradient-dark: linear-gradient(135deg, var(--charcoal) 0%, var(--dark) 100%);
+    --gradient-flag: linear-gradient(180deg, var(--ghana-red) 0%, var(--ghana-red) 33.33%, var(--ghana-gold) 33.33%, var(--ghana-gold) 66.66%, var(--ghana-green) 66.66%, var(--ghana-green) 100%);
+    --gradient-flag-horizontal: linear-gradient(90deg, var(--ghana-red) 0%, var(--ghana-red) 33.33%, var(--ghana-gold) 33.33%, var(--ghana-gold) 66.66%, var(--ghana-green) 66.66%, var(--ghana-green) 100%);
+    
+    /* ===== TYPOGRAPHY ===== */
+    --font-primary: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.25rem;
+    --font-size-2xl: 1.5rem;
+    --font-size-3xl: 1.875rem;
+    --font-size-4xl: 2.25rem;
+    --font-size-5xl: 3rem;
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    --line-height-tight: 1.25;
+    --line-height-normal: 1.5;
+    --line-height-relaxed: 1.75;
+    
+    /* ===== SPACING ===== */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    --spacing-2xl: 3rem;
+    --spacing-3xl: 4rem;
+    --spacing-4xl: 6rem;
+    
+    /* ===== BORDERS ===== */
+    --border-width: 1px;
+    --border-width-2: 2px;
+    --border-width-3: 3px;
+    --border-color: var(--light-gray);
+    --border-radius-sm: 4px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 12px;
+    --border-radius-xl: 16px;
+    --border-radius-2xl: 24px;
+    --border-radius-full: 9999px;
+    
+    /* ===== SHADOWS ===== */
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.15);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.2);
+    --shadow-xl: 0 12px 48px rgba(0, 0, 0, 0.25);
+    --shadow-gold: 0 4px 20px rgba(var(--ghana-gold-rgb), 0.3);
+    --shadow-green: 0 4px 20px rgba(var(--ghana-green-rgb), 0.3);
+    --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    
+    /* ===== TRANSITIONS ===== */
+    --transition-fast: 150ms ease;
+    --transition-normal: 250ms ease;
+    --transition-slow: 350ms ease;
+    --transition-slower: 500ms ease;
+    
+    /* ===== Z-INDEX ===== */
+    --z-dropdown: 100;
+    --z-sticky: 200;
+    --z-fixed: 300;
+    --z-modal-backdrop: 400;
+    --z-modal: 500;
+    --z-popover: 600;
+    --z-tooltip: 700;
+    --z-toast: 800;
+    
+    /* ===== LAYOUT ===== */
+    --container-sm: 640px;
+    --container-md: 768px;
+    --container-lg: 1024px;
+    --container-xl: 1280px;
+    --container-2xl: 1440px;
+    --header-height: 80px;
+    --footer-height: auto;
+    --sidebar-width: 280px;
+}
